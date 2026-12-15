@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: geoh5py
-  version: "0.13.0"
+  version: "0.14.0"
   python_min: '3.12'
   module_name: ${{ name|lower|replace("-", "_") }}
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://github.com/MiraGeoscience/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: 09e8bcd339b36f48a76e2823b8dd36197e3b9e0e6d77ce4076a279d93adaa567
+  sha256: 24bc2749804fe9ab6a8615606d5404eb2194df3d7590959e3bb7899a94c3259d
 
 build:
   number: 0
